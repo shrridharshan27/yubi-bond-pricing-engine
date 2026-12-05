@@ -1,0 +1,175 @@
+{
+  "instruments": [
+    {
+      "term_sheet": {
+        "instrument_id": "IN-GSEC-2034",
+        "issue_date": "2024-04-15",
+        "maturity_date": "2034-04-15",
+        "face_value": "1000",
+        "coupon_rate": "0.0718",
+        "frequency": 2,
+        "day_count": "ACT/ACT_ICMA",
+        "business_day_convention": "MODIFIED_FOLLOWING",
+        "stub_convention": "SHORT_FIRST",
+        "settlement_days": 1
+      },
+      "market_data": {
+        "valuation_date": "2026-12-05",
+        "yield_curve": [
+          {"tenor_years": "0.25", "rate": "0.0645"},
+          {"tenor_years": "1.0", "rate": "0.0660"},
+          {"tenor_years": "3.0", "rate": "0.0678"},
+          {"tenor_years": "5.0", "rate": "0.0692"},
+          {"tenor_years": "10.0", "rate": "0.0705"}
+        ],
+        "credit_spread_bps": "0",
+        "demand_model": {
+          "model_type": "constant_elasticity",
+          "reference_price": "100.0",
+          "reference_quantity": "50000000",
+          "elasticity": "-1.35"
+        }
+      }
+    },
+    {
+      "term_sheet": {
+        "instrument_id": "CORP-AAA-2030",
+        "issue_date": "2025-01-31",
+        "maturity_date": "2030-01-31",
+        "face_value": "1000",
+        "coupon_rate": "0.0825",
+        "frequency": 2,
+        "day_count": "30/360_US",
+        "business_day_convention": "MODIFIED_FOLLOWING",
+        "end_of_month": true,
+        "settlement_days": 2
+      },
+      "market_data": {
+        "valuation_date": "2026-12-05",
+        "yield_curve": [
+          {"tenor_years": "0.5", "rate": "0.0650"},
+          {"tenor_years": "2.0", "rate": "0.0670"},
+          {"tenor_years": "5.0", "rate": "0.0692"},
+          {"tenor_years": "10.0", "rate": "0.0705"}
+        ],
+        "credit_spread_bps": "85",
+        "demand_model": {
+          "model_type": "linear",
+          "reference_price": "101.0",
+          "reference_quantity": "20000000",
+          "slope": "450000"
+        }
+      }
+    },
+    {
+      "term_sheet": {
+        "instrument_id": "ZERO-STRIP-2029",
+        "issue_date": "2024-06-01",
+        "maturity_date": "2029-06-01",
+        "face_value": "1000",
+        "coupon_rate": "0",
+        "frequency": 0,
+        "day_count": "ACT/365F",
+        "business_day_convention": "FOLLOWING",
+        "settlement_days": 2
+      },
+      "market_data": {
+        "valuation_date": "2026-12-05",
+        "yield_curve": [
+          {"tenor_years": "1.0", "rate": "0.0660"},
+          {"tenor_years": "3.0", "rate": "0.0680"},
+          {"tenor_years": "5.0", "rate": "0.0695"}
+        ],
+        "credit_spread_bps": "25",
+        "demand_model": {
+          "model_type": "logistic",
+          "reference_price": "84.0",
+          "reference_quantity": "15000000",
+          "max_quantity": "30000000",
+          "steepness": "0.18"
+        }
+      }
+    },
+    {
+      "term_sheet": {
+        "instrument_id": "AMORT-INFRA-2031",
+        "issue_date": "2026-01-15",
+        "maturity_date": "2031-01-15",
+        "face_value": "10000",
+        "coupon_rate": "0.0890",
+        "frequency": 1,
+        "day_count": "ACT/360",
+        "business_day_convention": "MODIFIED_FOLLOWING",
+        "settlement_days": 2,
+        "amortization_schedule": [
+          {"payment_date": "2028-01-15", "principal_pct": "25"},
+          {"payment_date": "2029-01-15", "principal_pct": "25"},
+          {"payment_date": "2030-01-15", "principal_pct": "25"},
+          {"payment_date": "2031-01-15", "principal_pct": "25"}
+        ]
+      },
+      "market_data": {
+        "valuation_date": "2026-12-05",
+        "yield_curve": [
+          {"tenor_years": "1.0", "rate": "0.0660"},
+          {"tenor_years": "3.0", "rate": "0.0680"},
+          {"tenor_years": "5.0", "rate": "0.0695"}
+        ],
+        "credit_spread_bps": "140"
+      }
+    },
+    {
+      "term_sheet": {
+        "instrument_id": "CALLABLE-NBFC-2032",
+        "issue_date": "2025-07-01",
+        "maturity_date": "2032-07-01",
+        "face_value": "1000",
+        "coupon_rate": "0.0910",
+        "frequency": 2,
+        "day_count": "ACT/ACT_ISDA",
+        "business_day_convention": "MODIFIED_FOLLOWING",
+        "settlement_days": 2,
+        "step_up_schedule": [
+          {"effective_date": "2028-07-01", "coupon_rate": "0.0975"}
+        ],
+        "call_schedule": [
+          {"call_date": "2028-07-01", "call_price_pct": "101.0"},
+          {"call_date": "2030-07-01", "call_price_pct": "100.0"}
+        ]
+      },
+      "market_data": {
+        "valuation_date": "2026-12-05",
+        "yield_curve": [
+          {"tenor_years": "1.0", "rate": "0.0660"},
+          {"tenor_years": "3.0", "rate": "0.0680"},
+          {"tenor_years": "7.0", "rate": "0.0702"}
+        ],
+        "credit_spread_bps": "175"
+      }
+    },
+    {
+      "term_sheet": {
+        "instrument_id": "FRN-SOFR-2028",
+        "issue_date": "2026-02-10",
+        "maturity_date": "2028-03-31",
+        "face_value": "1000",
+        "coupon_rate": "0.0650",
+        "frequency": 4,
+        "day_count": "ACT/360",
+        "business_day_convention": "MODIFIED_FOLLOWING",
+        "stub_convention": "SHORT_FIRST",
+        "floating_spread_bps": "120",
+        "settlement_days": 2
+      },
+      "market_data": {
+        "valuation_date": "2026-12-05",
+        "yield_curve": [
+          {"tenor_years": "0.25", "rate": "0.0645"},
+          {"tenor_years": "1.0", "rate": "0.0660"},
+          {"tenor_years": "2.0", "rate": "0.0672"}
+        ],
+        "credit_spread_bps": "95"
+      }
+    }
+  ]
+}
