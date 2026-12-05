@@ -2,7 +2,7 @@
 **Candidate Name:** Shrri Dharshan DR  
 **Institution & Roll Identifier:** VIT Chennai | 23BPS1090 (Neo ID: V3K5M8Y3)  
 **GitHub Repository Link:** https://github.com/shrridharshan27/yubi-bond-pricing-engine  
-**Target Commit Hash:** [Pending initial commit]  
+**Target Commit Hash:** `ba3c2e286f276c7bd4c5e5f9b61c9b3e5690c985` (base implementation)  
 
 ## 1. Problem Definition
 Institutional fixed-income platforms require deterministic, audit-grade bond valuation across heterogeneous term sheets (bullet, zero-coupon, amortizing, step-up, callable, and floating-rate notes), calendar/day-count conventions, and market data snapshots. Standard IEEE-754 `float` arithmetic introduces binary rounding drift in accrued interest and cash flows, while naive root-finders can diverge on distressed or negative-yield bonds. Furthermore, primary issuance and secondary quoting require coupling valuation with price elasticity of demand to determine revenue-optimal offer prices.
